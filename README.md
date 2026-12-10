@@ -8,7 +8,7 @@ My current public CV can be found & downloaded [here](https://github.com/deadhan
 
 ## Specializations
 
-- **Generative AI & LLMs**: RAG, Agents, MCP, Fine-tuning (LoRA/RLHF), LangChain, Strands Agents
+- **Generative AI & LLMs**: RAG, Agents, LLM Ops (Deployment, Monitoring), LLM Evaluation (DeepEval) MCP, Fine-tuning (LoRA/RLHF), LangChain, Strands Agents
 - **ML & Data Engineering**: PyTorch, Python, AWS, Apache Iceberg, DuckDB, MLOps
 - **Leadership**: AI roadmap, team building, EU AI Act compliance, data governance
 
