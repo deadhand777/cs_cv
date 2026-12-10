@@ -13,6 +13,7 @@
     #h-bar() LLM Frameworks (Agno, CrewAI, HuggingFace, LangChain, LangGraph, LlamaIndex, Strands Agents)
     #h-bar() Models & APIs (Anthropic, Amazon Bedrock AgentCore, HuggingFace, Ollama)
     #h-bar() LLM Ops (Deployment, Monitoring)
+    #h-bar() LLM Evaluation (DeepEval)
     #h-bar() Fine-tuning (PEFT, LoRA, QLoRA, RLHF, DPO, Unsloth)
     #h-bar() Vector Databases (Amazon S3 Vectors, ChromaDB, FalkorDB, Qdrant)
     #h-bar() Model Context Protocol (MCP Server Implementation, Client Integration)
@@ -26,6 +27,7 @@
     #h-bar() Classical ML (Regression, Classification, Clustering, XGBoost, LightGBM, Scikit-learn)
     #h-bar() Deep Learning (Neural Networks, Transformers)
     #h-bar() Time Series (Forecasting, Classification, Anomaly Detection, Nixtla)
+    #h-bar() Process Mining
     #h-bar() Data Visualization (Plotly, Streamlit, Shiny)
   ],
 )
