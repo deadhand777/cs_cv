@@ -18,6 +18,7 @@
     [Built the data and AI strategy around the company's business goals and rolled it into day-to-day decision-making.],
     [Built a production AI platform for Intelligent Document Processing (IDP) on Strands Agents SDK and Amazon Bedrock AgentCore, with model serving, a REST API layer, and CI/CD pipelines; it cut after-contact work by 25%.],
     [Designed a distributed datalakehouse (AWS S3, Glue, Lake Formation, Firehose, DuckDB, Iceberg) with automated quality monitoring and observability; analytics, ML training, and product data access across the company all run on it.],
+    [Built a production lead prioritization model that ranks incoming leads by their calibrated probability of becoming a feasible offer. Scores leads via an event-driven AWS pipeline (EventBridge, Lambda, DynamoDB, SQS), with regular retraining on SageMaker Pipelines, a model-registry approval gate, and drift monitoring.],
     [Established an AI governance framework for the EU AI Act: model documentation, audit trails, explainability pipelines, and continuous bias monitoring for production decisioning systems.],
     [Rolled out Claude Code across the engineering team, which raised software development productivity by 40%.],
     [Shipped an ISMS and compliance agent (Bedrock AgentCore, Strands Agents, Claude Haiku 4.5, eu-central-1 for EU data residency). It answers information security and regulatory questions from the internal ISMS knowledge base with cited sources, using a vectorless manifest-then-fetch retrieval pattern.],
